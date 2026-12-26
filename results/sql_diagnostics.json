@@ -1,0 +1,126 @@
+{
+  "shards": [
+    {
+      "filename": "data/processed/events-00000-of-00004.parquet",
+      "rows": 500000
+    },
+    {
+      "filename": "data/processed/events-00001-of-00004.parquet",
+      "rows": 500000
+    },
+    {
+      "filename": "data/processed/events-00002-of-00004.parquet",
+      "rows": 500000
+    },
+    {
+      "filename": "data/processed/events-00003-of-00004.parquet",
+      "rows": 500000
+    }
+  ],
+  "leakage_audit": {
+    "leaked_uids": 0,
+    "leaked_same_uid_conversion_ids": 0,
+    "raw_criteo_cross_uid_conv_ids": 34
+  },
+  "traffic_breakdown": [
+    {
+      "traffic_type": "Click-Through (click=1)",
+      "impressions": 698551,
+      "obs_pct": 48.01,
+      "raw_conv_rows": 96427,
+      "unique_purchases": 69008,
+      "unique_attributed": 37467,
+      "obs_unique_attr": 20785,
+      "true_attr_cvr_pct": 5.36,
+      "obs_attr_cvr_pct": 6.2
+    },
+    {
+      "traffic_type": "View-Through (click=0)",
+      "impressions": 1301449,
+      "obs_pct": 29.43,
+      "raw_conv_rows": 0,
+      "unique_purchases": 0,
+      "unique_attributed": 0,
+      "obs_unique_attr": 0,
+      "true_attr_cvr_pct": 0.0,
+      "obs_attr_cvr_pct": 0.0
+    }
+  ],
+  "exogenous_volume_tiers": [
+    {
+      "volume_tier": "1. Low-Vol (<200 clicks)",
+      "num_campaigns": 198,
+      "clicks": 21509,
+      "weighted_obs_pct": 47.48,
+      "true_unique_attr": 1445,
+      "global_naive_bias_pct": 2.16,
+      "per_camp_naive_bias_pct": 7.93
+    },
+    {
+      "volume_tier": "2. Mid-Vol (200-1500 clicks)",
+      "num_campaigns": 358,
+      "clicks": 207075,
+      "weighted_obs_pct": 47.33,
+      "true_unique_attr": 9752,
+      "global_naive_bias_pct": 23.05,
+      "per_camp_naive_bias_pct": 4.47
+    },
+    {
+      "volume_tier": "3. High-Vol (>1500 clicks)",
+      "num_campaigns": 113,
+      "clicks": 469967,
+      "weighted_obs_pct": 48.33,
+      "true_unique_attr": 26270,
+      "global_naive_bias_pct": 13.51,
+      "per_camp_naive_bias_pct": 8.98
+    }
+  ],
+  "conversion_lag": [
+    {
+      "unique_attr_conversions": 37467,
+      "median_lag_hrs": 1.55,
+      "p75_lag_hrs": 144.35,
+      "p90_lag_hrs": 387.31,
+      "p99_lag_hrs": 679.05,
+      "safari_click_share_pct": 25.47,
+      "safari_attr_conversions": 8929,
+      "safari_7d_censored_conv": 2355,
+      "within_safari_7d_censored_pct": 26.37,
+      "overall_7d_censored_pct": 6.29
+    }
+  ],
+  "click_touch_funnel": [
+    {
+      "touch_bucket": "1. 1st touch",
+      "clicks": 472153,
+      "click_share_pct": 67.59,
+      "obs_pct": 48.06,
+      "true_attr_cvr_pct": 4.8,
+      "obs_attr_cvr_pct": 5.56
+    },
+    {
+      "touch_bucket": "2. 2nd touch",
+      "clicks": 116653,
+      "click_share_pct": 16.7,
+      "obs_pct": 44.4,
+      "true_attr_cvr_pct": 6.0,
+      "obs_attr_cvr_pct": 7.05
+    },
+    {
+      "touch_bucket": "3. 3-5 touches",
+      "clicks": 82641,
+      "click_share_pct": 11.83,
+      "obs_pct": 49.69,
+      "true_attr_cvr_pct": 7.12,
+      "obs_attr_cvr_pct": 8.03
+    },
+    {
+      "touch_bucket": "4. 6+ touches",
+      "clicks": 27104,
+      "click_share_pct": 3.88,
+      "obs_pct": 57.46,
+      "true_attr_cvr_pct": 7.16,
+      "obs_attr_cvr_pct": 7.87
+    }
+  ]
+}

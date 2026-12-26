@@ -1,0 +1,9 @@
+[project]
+name = "attribflow"
+version = "0.3.0"
+description = "Privacy-preserving ad conversion measurement, causal debiasing, and ONNX serving pipeline"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
